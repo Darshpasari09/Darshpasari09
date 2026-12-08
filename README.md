@@ -28,11 +28,15 @@ I'm a Computer Science and Engineering student at **VIT Chennai** who enjoys tur
 
 ## Currently Working On
 
-### Flutter Profile Application
+### Grain-Eye — Grain Risk Assessment
 
-I'm currently developing a personal profile application using **Flutter**. The project is focused on building a clean mobile interface for presenting a profile, social links, and certificates, with the goal of packaging it as an APK.
+I'm currently working on **Grain-Eye**, an IoT project exploring how sensor readings can help assess grain-storage conditions.
 
-**Current learning focus:** Flutter UI, Dart, reusable widgets, navigation, asset management, and app deployment.
+- Experimenting with ESP-based microcontrollers and environmental / gas sensors.
+- Working on collecting readings for healthy and affected grain samples.
+- Exploring sensor-data logging and preparing datasets for analysis.
+
+**Technologies explored:** ESP8266 / ESP32, DHT22, MQ-series sensors, OLED, CSV data collection.
 
 ---
 
@@ -40,16 +44,16 @@ I'm currently developing a personal profile application using **Flutter**. The p
 
 These are the three projects I want to feature most prominently on my profile.
 
-### 1. [MDP_FIRST_PROJECT — AdaptIQ](https://github.com/Darshpasari09/MDP_FIRST_PROJECT)
+### 1. [MDP_FIRST_PROJECT — Stress Detection Wristband](https://github.com/Darshpasari09/MDP_FIRST_PROJECT)
 
-An adaptive learning platform designed to personalize learning through performance tracking and hardware-integrated question generation.
+A wearable stress-monitoring project developed as my multidisciplinary project (MDP). It explores collecting pulse and temperature readings and sending sensor data to a backend for basic stress-level classification.
 
-- Learning platform with progress dashboards and adaptive assessments.
-- Combines a web interface, backend logic, and a hardware component.
-- AI-generated questions use a configured Grok API key.
-- A project exploring the intersection of learning applications and hardware.
+- Uses a MAX30102 pulse sensor to collect heart-rate data.
+- Uses an LM35 temperature sensor with an ESP32-based setup.
+- Sends readings over Wi-Fi to a FastAPI backend.
+- Applies simple threshold-based logic to classify stress levels.
 
-**Technologies explored:** Python, web development, API integration, hardware integration.
+**Technologies explored:** ESP32, MAX30102, LM35, Python, FastAPI, REST APIs.
 
 ### 2. [CraftCheck Backend](https://github.com/Darshpasari09/craftcheck-backend)
 
@@ -91,7 +95,7 @@ One of my earliest programming projects — a beginner-level car stock managemen
 
 ## Other Projects
 
-Alongside the featured projects, I've worked on other applications and technical projects. The order below reflects how I want to present them.
+Alongside the featured projects, I've worked on other applications and technical projects. They reflect my continued exploration of app development, embedded systems, backend development, and practical problem-solving.
 
 ### 1. [Smart Prosthetic Gait Analysis](https://github.com/Darshpasari09/prosthetic-sih)
 
@@ -105,27 +109,25 @@ A Flutter-based, local-first expense tracker for college groups. It supports equ
 
 **Technologies:** Flutter, Dart, Provider, Hive, fl_chart, algorithms.
 
-### 3. Grain-Eye — Grain Risk Assessment
+### 3. [To-do List](https://github.com/Darshpasari09/To-do-List)
 
-An IoT project explored through hardware prototyping and sensor-data collection to assess grain-storage conditions. Work has included microcontrollers, environmental and gas sensors, and collecting readings for healthy and affected grain samples.
+A simple browser-based to-do list application for adding and managing tasks.
 
-**Technologies explored:** ESP8266 / ESP32, DHT22, MQ-series sensors, OLED, CSV data collection.
+**Technologies:** HTML, CSS, JavaScript.
 
-### 4. Stress Detection Wristband
+### 4. [Stack-up](https://github.com/Darshpasari09/Stack-up)
 
-A wearable monitoring project explored using pulse and temperature sensors. Sensor readings are sent to a backend for basic stress-level classification.
+A project workspace containing a finance-AI project.
 
-**Technologies explored:** ESP32, MAX30102, LM35, FastAPI, Python, REST APIs.
+**Focus:** Exploring application development and AI-related project ideas.
 
-### Additional Repositories
+### 5. [DevilDEV](https://github.com/Darshpasari09/DevilDEV)
 
-I also maintain smaller projects, experiments, and practice repositories, including:
+A web development project repository containing frontend pages and JavaScript functionality.
 
-- [To-do List](https://github.com/Darshpasari09/To-do-List)
-- [Stack-up](https://github.com/Darshpasari09/Stack-up)
-- [DevilDEV](https://github.com/Darshpasari09/DevilDEV)
+**Technologies:** HTML, CSS, JavaScript.
 
-You can find the rest of my work in the [complete repository list](https://github.com/Darshpasari09?tab=repositories).
+You can find all my work in the [complete repository list](https://github.com/Darshpasari09?tab=repositories).
 
 ---
 
