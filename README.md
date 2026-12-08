@@ -38,6 +38,11 @@ I'm currently working on **Grain-Eye**, an IoT project exploring how sensor read
 
 **Technologies explored:** ESP8266 / ESP32, DHT22, MQ-series sensors, OLED, CSV data collection.
 
+### Bahi Khatta
+
+A **private project in development** focused on making everyday financial organization simpler. The repository and implementation details are kept private while I work on it.
+
+
 ---
 
 ## Featured Projects — Top 3
