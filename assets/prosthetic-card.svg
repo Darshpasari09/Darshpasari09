@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" role="img" aria-labelledby="t d">
+<title id="t">Smart Prosthetic Gait Analysis artwork</title><desc id="d">A technical line illustration of a prosthetic leg with sensor points.</desc>
+<rect width="960" height="300" fill="#142235"/>
+<g opacity=".12" stroke="#a8bac6"><path d="M0 60H960M0 120H960M0 180H960M0 240H960M160 0V300M320 0V300M480 0V300M640 0V300M800 0V300"/></g>
+<text x="48" y="68" fill="#8db9ae" font-family="Arial,sans-serif" font-size="16" letter-spacing="3">OTHER PROJECT / 01</text>
+<text x="48" y="119" fill="#f2f1eb" font-family="Arial,sans-serif" font-size="34" font-weight="700">Smart Prosthetic</text>
+<text x="48" y="153" fill="#a9b9c4" font-family="Arial,sans-serif" font-size="17">Gait analysis &amp; phase classification</text>
+<text x="48" y="216" fill="#d0d9dc" font-family="Arial,sans-serif" font-size="15">ESP32-S3 · IMU · FSR sensors · FastAPI</text>
+<g transform="translate(645 35)" stroke-linecap="round" stroke-linejoin="round">
+<path d="M103 5L135 5L146 104L126 145L116 238" fill="none" stroke="#d6b17b" stroke-width="18"/>
+<path d="M103 5L135 5L146 104L126 145L116 238" fill="none" stroke="#f0dfc4" stroke-width="3"/>
+<path d="M116 238L65 253L30 253" fill="none" stroke="#f0dfc4" stroke-width="14"/>
+<rect x="86" y="41" width="54" height="38" rx="6" fill="#1d3a4b" stroke="#6eb6a5" stroke-width="3"/>
+<circle cx="112" cy="60" r="7" fill="#6eb6a5"/>
+<g fill="#d9a96c" stroke="#142235" stroke-width="3"><circle cx="133" cy="104" r="9"/><circle cx="125" cy="153" r="9"/><circle cx="82" cy="251" r="9"/></g>
+<path d="M133 104H197M125 153H216M82 251H213" stroke="#6eb6a5" stroke-width="2" stroke-dasharray="5 5"/>
+<g fill="#9dc9bd"><circle cx="197" cy="104" r="4"/><circle cx="216" cy="153" r="4"/><circle cx="213" cy="251" r="4"/></g>
+</g>
+</svg>
