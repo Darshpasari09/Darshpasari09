@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" role="img" aria-labelledby="t d">
+<title id="t">Campus QuickSplit project artwork</title><desc id="d">Expense splitting dashboard with equal share indicators and participant balances.</desc>
+<rect width="960" height="300" fill="#142235"/>
+<g opacity=".12" stroke="#a8bac6"><path d="M0 60H960M0 120H960M0 180H960M0 240H960M160 0V300M320 0V300M480 0V300M640 0V300M800 0V300"/></g>
+<text x="48" y="68" fill="#8db9ae" font-family="Arial,sans-serif" font-size="16" letter-spacing="3">OTHER PROJECT / 02</text>
+<text x="48" y="119" fill="#f2f1eb" font-family="Arial,sans-serif" font-size="34" font-weight="700">Campus QuickSplit</text>
+<text x="48" y="153" fill="#a9b9c4" font-family="Arial,sans-serif" font-size="17">Local-first group expense tracker</text>
+<text x="48" y="216" fill="#d0d9dc" font-family="Arial,sans-serif" font-size="15">Flutter · Dart · Hive · Settlement algorithms</text>
+<g transform="translate(590 38)">
+<rect width="300" height="220" rx="12" fill="#0d1724" stroke="#547083" stroke-width="2"/>
+<rect x="18" y="18" width="264" height="42" rx="6" fill="#20374b"/>
+<text x="34" y="44" fill="#f2f1eb" font-family="Arial,sans-serif" font-size="14">GROUP BALANCE</text>
+<text x="265" y="45" fill="#8db9ae" text-anchor="end" font-family="Arial,sans-serif" font-size="15">₹1,200</text>
+<g transform="translate(24 81)">
+<circle cx="26" cy="25" r="19" fill="#6eb6a5"/><circle cx="26" cy="19" r="7" fill="#142235"/><path d="M13 39Q26 24 39 39" fill="#142235"/>
+<circle cx="117" cy="25" r="19" fill="#d6ad75"/><circle cx="117" cy="19" r="7" fill="#142235"/><path d="M104 39Q117 24 130 39" fill="#142235"/>
+<circle cx="208" cy="25" r="19" fill="#738ca1"/><circle cx="208" cy="19" r="7" fill="#142235"/><path d="M195 39Q208 24 221 39" fill="#142235"/>
+<g fill="#d5e0df" font-family="Arial,sans-serif" font-size="12" text-anchor="middle"><text x="26" y="67">You</text><text x="117" y="67">Asha</text><text x="208" y="67">Ravi</text></g>
+</g>
+<rect x="24" y="174" width="252" height="28" rx="5" fill="#1c3043"/>
+<rect x="24" y="174" width="84" height="28" rx="5" fill="#6eb6a5"/>
+<rect x="108" y="174" width="84" height="28" fill="#d6ad75"/>
+<rect x="192" y="174" width="84" height="28" rx="5" fill="#738ca1"/>
+</g>
+</svg>
