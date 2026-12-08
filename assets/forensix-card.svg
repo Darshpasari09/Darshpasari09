@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" role="img" aria-labelledby="t d">
+<title id="t">ForensiX project artwork</title><desc id="d">Case management records represented by a folder and connected database layers.</desc>
+<rect width="960" height="360" fill="#142235"/>
+<g opacity=".1" stroke="#a8bac6"><path d="M0 60H960M0 120H960M0 180H960M0 240H960M160 0V360M320 0V360M480 0V360M640 0V360M800 0V360"/></g>
+<text x="54" y="76" fill="#8db9ae" font-family="Arial,sans-serif" font-size="18" letter-spacing="4">PROJECT / 03</text>
+<text x="54" y="130" fill="#f2f1eb" font-family="Arial,sans-serif" font-size="40" font-weight="700">ForensiX</text>
+<text x="54" y="164" fill="#a9b9c4" font-family="Arial,sans-serif" font-size="18">Case management · DBMS</text>
+<text x="54" y="232" fill="#d0d9dc" font-family="Arial,sans-serif" font-size="16">A project that strengthened my</text>
+<text x="54" y="256" fill="#d0d9dc" font-family="Arial,sans-serif" font-size="16">understanding of relational databases.</text>
+<g transform="translate(430 48)">
+<rect width="455" height="245" rx="13" fill="#0d1724" stroke="#547083" stroke-width="2"/>
+<g transform="translate(38 57)">
+<path d="M8 18H128L148 42H360V158H8Z" fill="#263e52" stroke="#d4a86e" stroke-width="2"/>
+<path d="M8 18V5H112L128 18" fill="none" stroke="#d4a86e" stroke-width="3"/>
+<rect x="28" y="57" width="184" height="78" rx="6" fill="#17293b" stroke="#6a8799"/>
+<text x="45" y="82" fill="#8db9ae" font-family="Arial,sans-serif" font-size="12" letter-spacing="1.5">CASE RECORD</text>
+<g fill="#9fb1be"><rect x="45" y="96" width="135" height="6" rx="3"/><rect x="45" y="111" width="108" height="6" rx="3"/></g>
+<g transform="translate(235 45)">
+<ellipse cx="52" cy="14" rx="48" ry="14" fill="#6eb6a5"/>
+<path d="M4 14V91C4 99 25 106 52 106S100 99 100 91V14" fill="#284b56" stroke="#6eb6a5" stroke-width="2"/>
+<path d="M4 39C4 47 25 54 52 54S100 47 100 39M4 65C4 73 25 80 52 80S100 73 100 65" fill="none" stroke="#91c8b8" stroke-width="2"/>
+<ellipse cx="52" cy="14" rx="48" ry="14" fill="none" stroke="#a9d4c8" stroke-width="2"/>
+</g>
+</g>
+</g>
+</svg>
