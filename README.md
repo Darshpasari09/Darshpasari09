@@ -40,7 +40,7 @@ I'm currently working on **Grain-Eye**, an IoT project exploring how sensor read
 
 ### Bahi Khatta
 
-A **private project in development** focused on making everyday financial organization simpler. The repository and implementation details are kept private while I work on it.
+I'm developing **Bahi Khatta** in a private repository. It is a personal finance project focused on making everyday financial organization simpler; implementation details are intentionally not shared publicly at this stage.
 
 
 ---
