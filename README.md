@@ -71,21 +71,21 @@ The three projects I want visitors to explore first.
 <table>
   <tr>
     <td width="33%" valign="top">
-      <img src="./assets/mdp-stress-card.svg" alt="MDP stress monitoring artwork" width="100%" />
+      <img src="https://raw.githubusercontent.com/Darshpasari09/MDP_FIRST_PROJECT/main/assets/screenshots/dashboard-overview.png" alt="AdaptIQ dashboard screenshot" width="100%" />
       <h3>01 · MDP — Stress Detection Wristband</h3>
       A wearable monitoring project using pulse and temperature readings, with a backend for storing readings and classifying basic stress levels.
       <p><strong>Worked with:</strong><br/>ESP32 · MAX30102 · LM35 · Python · FastAPI</p>
       <a href="https://github.com/Darshpasari09/MDP_FIRST_PROJECT">View repository ↗</a>
     </td>
     <td width="33%" valign="top">
-      <img src="./assets/craftcheck-card.svg" alt="CraftCheck backend artwork" width="100%" />
+      <img src="https://raw.githubusercontent.com/Darshpasari09/craftcheck-backend/main/organizer_dashboard.jpg" alt="CraftCheck organizer dashboard screenshot" width="100%" />
       <h3>02 · CraftCheck Backend</h3>
       Backend for a Minecraft-themed event and registration system, including API routes, authentication, role-aware operations, and concurrency-focused work.
       <p><strong>Worked with:</strong><br/>Node.js · Express · SQLite · JavaScript</p>
       <a href="https://github.com/Darshpasari09/craftcheck-backend">View repository ↗</a>
     </td>
     <td width="33%" valign="top">
-      <img src="./assets/forensix-card.svg" alt="ForensiX database project artwork" width="100%" />
+      <img src="https://raw.githubusercontent.com/Darshpasari09/ForensiX/main/docs/screenshots/01-home-dashboard.jpg" alt="ForensiX home dashboard screenshot" width="100%" />
       <h3>03 · ForensiX</h3>
       A police case-management DBMS project that helped me understand relational database design, SQL, constraints, and transactional workflows in an application.
       <p><strong>Worked with:</strong><br/>Python · Flask · MySQL · SQL</p>
