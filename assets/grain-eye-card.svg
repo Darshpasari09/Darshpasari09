@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" role="img" aria-labelledby="t d">
+<title id="t">Grain-Eye project artwork</title><desc id="d">Grain silos and a sensor node representing storage-condition monitoring.</desc>
+<rect width="960" height="300" fill="#142235"/>
+<g opacity=".12" stroke="#a8bac6"><path d="M0 60H960M0 120H960M0 180H960M0 240H960M160 0V300M320 0V300M480 0V300M640 0V300M800 0V300"/></g>
+<text x="48" y="68" fill="#8db9ae" font-family="Arial,sans-serif" font-size="16" letter-spacing="3">CURRENT PROJECT / IOT</text>
+<text x="48" y="119" fill="#f2f1eb" font-family="Arial,sans-serif" font-size="38" font-weight="700">Grain-Eye</text>
+<text x="48" y="153" fill="#a9b9c4" font-family="Arial,sans-serif" font-size="18">Grain storage condition assessment</text>
+<text x="48" y="216" fill="#d0d9dc" font-family="Arial,sans-serif" font-size="15">ESP-based hardware · environmental sensing</text>
+<g transform="translate(560 42)">
+<g stroke="#d7b47a" stroke-width="3">
+<path d="M30 80V30Q30 8 70 8Q110 8 110 30V80Z" fill="#243e50"/>
+<path d="M138 80V30Q138 8 178 8Q218 8 218 30V80Z" fill="#243e50"/>
+<path d="M30 30Q70 52 110 30M138 30Q178 52 218 30" fill="none"/>
+<path d="M30 80H110M138 80H218" fill="none"/>
+<path d="M70 80V198M178 80V198" stroke="#9eb9bf" stroke-width="2"/>
+</g>
+<g fill="#d6b276"><path d="M52 197Q70 162 88 197Z"/><path d="M159 197Q178 162 197 197Z"/></g>
+<rect x="272" y="74" width="94" height="92" rx="10" fill="#0d1724" stroke="#6eb6a5" stroke-width="3"/>
+<rect x="290" y="92" width="58" height="32" rx="4" fill="#203b4b" stroke="#8fc8b9"/>
+<circle cx="319" cy="108" r="6" fill="#8fc8b9"/>
+<path d="M319 67V49M304 58Q319 43 334 58M294 48Q319 22 344 48" fill="none" stroke="#6eb6a5" stroke-width="3" stroke-linecap="round"/>
+<path d="M218 119H272" fill="none" stroke="#6eb6a5" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="218" cy="119" r="4" fill="#6eb6a5"/>
+<path d="M18 226H390" stroke="#6eb6a5" stroke-width="2"/>
+</g></svg>
