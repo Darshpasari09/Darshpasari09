@@ -160,8 +160,8 @@ You can find all my work in the [complete repository list](https://github.com/Da
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Darshpasari09&show_icons=true&hide_border=true&theme=transparent)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Darshpasari09&layout=compact&hide_border=true&theme=transparent)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Darshpasari09&show_icons=true&hide_border=true&theme=transparent)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=Darshpasari09&layout=compact&hide_border=true&theme=transparent)
 
 </div>
 
