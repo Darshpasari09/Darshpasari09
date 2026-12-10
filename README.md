@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="https://sage-toffee-fd6f38.netlify.app/">Portfolio & Certificates</a>
+  <a href="https://www.linkedin.com/in/darsh-pasari-619a18365/">LinkedIn Profile</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/Darshpasari09">GitHub</a>
   &nbsp;·&nbsp;
@@ -161,11 +161,11 @@ One of my earliest programming projects: a beginner-level car stock management p
 
 ---
 
-## Portfolio & Contact
+## Connect & Contact
 
 <p align="center">
-  <a href="https://sage-toffee-fd6f38.netlify.app/">
-    <img src="https://img.shields.io/badge/PORTFOLIO-Visit%20my%20portfolio-356859?style=for-the-badge" alt="Visit portfolio"/>
+  <a href="https://www.linkedin.com/in/darsh-pasari-619a18365/">
+    <img src="https://img.shields.io/badge/LINKEDIN-Connect%20with%20me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect with me on LinkedIn"/>
   </a>
   &nbsp;
   <a href="https://github.com/Darshpasari09?tab=repositories">
